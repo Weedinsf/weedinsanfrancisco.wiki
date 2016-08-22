@@ -1,0 +1,11 @@
+It is very common to have an argument about the use of medical marijuana (MMJ). Even after proving its medicinal benefits, there are many people who oppose the legalization of MMJ. While everyone has his own point of view, people shouldn't only consider the dark side of medical marijuana. Though many people know marijuana as a drug used for recreational purpose, however, Cannabis (scientific name of medical marijuana) is no less a boon to the mankind that helps treat several types of medical conditions.
+
+Due to the fact that MMJ has several medicinal benefits, many clinics are supporting its use. In several states in the U.S., where the use of medical marijuana is not banned, it's very common to find MMJ dispensaries and pot shops. However, dealing with marijuana and MMJ infused products is not a piece of cake. There are many formalities a dispensary needs to complete in order to keep MMJ infused products. Same is the case with the patient who is seeking treatment with the medical marijuana. The patient is required to have a written prescription from a legal MMJ doctor for having medical marijuana.
+
+If you're also recommended to consume MMJ, then you should get the best quality products. And to get to the best products, you should reach the best MMJ dispensary. As mentioned above, finding a good pot shop or MMJ dispensary could be a daunting task, even if you live in a marijuana state. Therefore, it is very much recommended to know about the pot shop or dispensary before you make your decision.
+
+The best way to find the best stop-shop is to browse online portals. Yes! This is, in fact, the simplest and easiest possible way that lets you find, compare and choose the best store. All you need to do is to enter the right phrase or keyword. For example, if you reside in San Francisco, then you can enter [**Weed in San Francisco**](http://www.weedinsf.com/) to find the right stop-shop.
+
+Thinking, how does browsing over the web help you make the right decision? Well, many renowned pot shops and MMJ dispensaries have their online presence over the internet. Thus, you can browse them and also go through the comment and review section to get first hand experience.
+
+So, what are you waiting for? Open your computer, browse online portals and choose the best stop-shop to buy MMJ infused products.
